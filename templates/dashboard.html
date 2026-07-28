@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h2>📦 Inventory Dashboard</h2>
+
+<div>
+
+<a href="/dashboard">Home</a>
+<a href="/add">Add Product</a>
+<a href="/products">Products</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+</nav>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>Total Products</h3>
+
+<h1>{{total}}</h1>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Total Stock</h3>
+
+<h1>{{stock}}</h1>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Stock Value</h3>
+
+<h1>₹ {{value}}</h1>
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="welcome">
+
+<h1>
+Welcome Admin 👋
+</h1>
+
+<p>
+Manage your inventory easily
+</p>
+
+</div>
+
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>

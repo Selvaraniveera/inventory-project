@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Add Product</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h2>📦 Add Product</h2>
+
+<a href="/dashboard">
+Dashboard
+</a>
+
+</nav>
+
+
+
+<div class="form-box">
+
+
+<form method="POST">
+
+
+<input 
+name="productid"
+placeholder="Product ID"
+required>
+
+
+
+<input 
+name="name"
+placeholder="Product Name"
+required>
+
+
+
+<input 
+id="quantity"
+name="quantity"
+type="number"
+placeholder="Quantity"
+min="1"
+oninput="calculatePrice()"
+required>
+
+
+
+<input 
+id="unitprice"
+type="number"
+placeholder="Unit Price"
+min="0"
+oninput="calculatePrice()"
+required>
+
+
+
+<input 
+id="totalprice"
+name="price"
+type="number"
+placeholder="Total Price"
+readonly>
+
+
+
+<select name="category" required>
+
+
+<option value="">
+Select Category
+</option>
+
+
+<option>
+Groceries
+</option>
+
+
+<option>
+Food
+</option>
+
+
+<option>
+Stationary
+</option>
+
+
+<option>
+Furniture
+</option>
+
+
+<option>
+Clothes
+</option>
+
+
+<option>
+Electronics
+</option>
+
+
+<option>
+Medical
+</option>
+
+
+<option>
+Sports
+</option>
+
+
+<option>
+Beauty Products
+</option>
+
+
+<option>
+Books
+</option>
+
+
+<option>
+Others
+</option>
+
+
+</select>
+
+
+
+<button type="submit">
+
+Add Product
+
+</button>
+
+
+
+</form>
+
+
+</div>
+
+
+
+<script src="/static/script.js"></script>
+
+
+</body>
+
+</html>

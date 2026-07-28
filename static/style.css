@@ -1,0 +1,418 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',Arial,sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2,#ff758c);
+    color:#333;
+
+}
+
+
+
+/* LOGIN PAGE */
+
+.login-body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+.login-box{
+
+    width:380px;
+    padding:40px;
+    background:white;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+
+    animation:zoom 0.8s;
+
+}
+
+
+.login-box h1{
+
+    color:#764ba2;
+    margin-bottom:25px;
+
+}
+
+
+.login-box input{
+
+    width:100%;
+    padding:14px;
+    margin:12px 0;
+    border:none;
+    outline:none;
+
+    background:#f1f1f1;
+    border-radius:15px;
+
+}
+
+
+
+button{
+
+    width:100%;
+    padding:14px;
+
+    border:none;
+    border-radius:20px;
+
+    background:linear-gradient(
+    45deg,#667eea,#764ba2);
+
+    color:white;
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+/* NAVBAR */
+
+
+nav{
+
+    background:white;
+
+    padding:20px 40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+}
+
+
+nav h2{
+
+    color:#764ba2;
+
+}
+
+
+nav a{
+
+    text-decoration:none;
+
+    margin-left:20px;
+
+    color:#667eea;
+
+    font-weight:bold;
+
+}
+
+
+nav a:hover{
+
+    color:#ff4b6e;
+
+}
+
+
+
+
+/* DASHBOARD CARDS */
+
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin:50px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+    width:250px;
+
+    padding:35px;
+
+    background:white;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,.2);
+
+    animation:slide 1s;
+
+    transition:.4s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.card h3{
+
+    color:#764ba2;
+
+}
+
+
+.card h1{
+
+    font-size:45px;
+
+    margin-top:20px;
+
+    color:#ff4b6e;
+
+}
+
+
+
+
+
+.welcome{
+
+    background:white;
+
+    width:80%;
+
+    margin:auto;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+}
+
+
+
+
+
+/* FORM */
+
+
+.form-box{
+
+    background:white;
+
+    width:450px;
+
+    padding:40px;
+
+    margin:50px auto;
+
+    border-radius:30px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+
+}
+
+
+
+.form-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:10px 0;
+
+    border-radius:15px;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+
+
+/* TABLE */
+
+
+table{
+
+    width:90%;
+
+    margin:40px auto;
+
+    background:white;
+
+    border-collapse:collapse;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+
+}
+
+
+
+th{
+
+    background:#764ba2;
+
+    color:white;
+
+    padding:18px;
+
+}
+
+
+
+td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+tr:hover{
+
+    background:#f3eaff;
+
+}
+
+
+
+.delete{
+
+    background:#ff4b6e;
+
+    color:white;
+
+    padding:8px 15px;
+
+    border-radius:15px;
+
+    text-decoration:none;
+
+}
+
+
+
+
+/* ANIMATION */
+
+
+@keyframes zoom{
+
+from{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+
+
+@keyframes slide{
+
+from{
+
+transform:translateY(50px);
+
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+
+
+
+@media(max-width:700px){
+
+nav{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+
+.cards{
+
+margin:20px;
+
+}
+
+
+.form-box{
+
+width:90%;
+
+}
+
+
+}
